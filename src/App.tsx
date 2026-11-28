@@ -1291,7 +1291,7 @@ function host(s: { title: string; uri: string }): string {
 
 function friendly(e: unknown): string {
   const msg = (e as Error)?.message ?? String(e);
-  if (/app.?check/i.test(msg)) return "Firebase App Check blocked the request. If you're testing, register this browser's debug token in the Firebase console.";
+  if (/app.?check/i.test(msg)) return "The cloud's security check didn't pass on this browser, so ROOK couldn't reach Gemini in the cloud. Try Google Chrome with any VPN turned off, then ask again. Answers on your device still work.";
   if (/quota|\b429\b|rate.?limit|RESOURCE_EXHAUSTED/i.test(msg)) return "The cloud model is busy (rate limit). Try again in a moment.";
   if (/api.?key|\b40[03]\b|PERMISSION_DENIED|not been used in project|is disabled/i.test(msg))
     return "Firebase refused the request. Check that AI Logic (Gemini Developer API) is enabled for this project and the web app's config is right.";
