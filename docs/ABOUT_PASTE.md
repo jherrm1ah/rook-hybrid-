@@ -1,3 +1,35 @@
+## The problem
+
+Billions of people now use AI, but most of them **pay for it with their privacy**. Every question, every client's name, every email address and every line of company code is sent to a server far away, even when a small model on their own computer could have answered. For small businesses in places like Nigeria it is worse: every request costs money, every answer needs a strong connection, and a customer's private details end up somewhere they never agreed to.
+
+And when AI helps, it usually just **tells** you what to do, then leaves you alone with a long list of steps.
+
+ROOK solves both: it **thinks on your device first**, and it **does the task with you**, watching your screen step by step.
+
+## What ROOK prevents
+
+- **Leaking people's details.** Names, emails, phone numbers and account numbers are hidden on your device before anything reaches the cloud.
+- **Confident wrong answers.** Gemini Nano grades its own answer; if it's unsure (fresh facts, tax, law, medicine), ROOK asks a stronger cloud model instead of guessing.
+- **Paying for questions your computer can answer.** Everyday requests cost nothing.
+- **Being stuck when the internet drops.** ROOK keeps working offline.
+- **Following AI blindly.** You stay in control and see every step: ROOK never clicks for you, and you can check exactly what the cloud saw.
+
+## Things ROOK does with you, while you watch
+
+- **Code with you, and help you understand it.** Share your editor and ask "what does this function do?" or "why is this failing?". ROOK reads the code on your screen, explains it line by line in plain words, and tells you exactly what to change and where. You make the change yourself, so you learn how your code works instead of copying something you don't understand.
+- **Text someone.** "Remind Tunde about the invoice, politely." Gemini Nano drafts it on your device, with Tunde's name and number never sent anywhere. You read it, change a word if you like, and send it.
+- **Fill in a form or set up an account.** ROOK sees the page and tells you the next field and what to type, one step at a time.
+- **Understand anything on your screen.** A confusing bill, an error message, a chart: tap Look and ROOK explains it.
+
+## Wow facts about ROOK
+
+- **The AI checks its own homework.** Gemini Nano writes an answer, then grades it on your device. Only if it's unsure does the cloud get involved.
+- **The cloud never sees your secrets, and you can prove it.** "What the cloud saw" shows, side by side, what you wrote and what the cloud actually received: `[NAME_1]`, `[EMAIL_1]`, never the real thing.
+- **Unplug the internet and it keeps thinking.** Gemini Nano runs entirely inside Chrome.
+- **It floats over everything.** ROOK becomes a small bird on top of every tab and app, ready when you need it.
+- **The bird is alive.** It moves the way ROOK is working: thinking, checking, guarding your details, drafting. You know what it's doing without reading a word.
+- **It's honest about itself.** Every answer shows where it ran (your device or the cloud), how sure it was, and how long each step took.
+
 ## Inspiration
 
 Most AI assistants send everything to the cloud: the names, emails and phone numbers of the people you work with, and every small question, even ones a model on your own computer could answer. For small businesses in places like Nigeria, that means paying for every request, needing a strong connection, and trusting a server with customers' private details.
