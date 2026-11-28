@@ -8,6 +8,10 @@ We wanted an assistant that behaves like a careful person: handle what you can y
 
 ROOK is an AI assistant that runs Gemini Nano inside Chrome and uses the cloud only when needed.
 
+It doesn't just tell you what to do. **It does the task with you.** With your permission, ROOK watches your screen and guides you step by step ("click Settings, now type the invoice number here"), checking each step as you go. It's like a patient colleague sitting next to you.
+
+- **Do it with you (Follow).** Share your screen and ask for help with any task: filling a form, setting up an account, finding a setting. ROOK sees what you see and tells you the next click or the next thing to type, one step at a time. You stay in control: ROOK never clicks for you, and you can stop sharing at any moment.
+
 - **Device first.** Everyday requests are answered on the device by Gemini Nano: private, fast and free. Simple calculations are answered instantly without any AI.
 - **Self-check.** After answering, Gemini Nano grades its own answer on the device. If it is confident, the cloud is never called. If it is unsure (fresh facts, expert topics, hard reasoning), ROOK asks the cloud model to improve the answer, and you can still see the device's first answer.
 - **Privacy Shield.** Before anything goes to the cloud, ROOK replaces emails, phone numbers, card and account numbers on the device, and Gemini Nano finds people's names and addresses. The cloud sees placeholders like [NAME_1]; ROOK puts the real details back into the answer locally.
@@ -18,7 +22,7 @@ ROOK is an AI assistant that runs Gemini Nano inside Chrome and uses the cloud o
 - **Look.** Share a window and ROOK explains what's on it; a scan line shows exactly what it captured.
 - **The living ROOK.** The ROOK bird moves the way ROOK is working (thinking, checking, guarding your details, drafting), so you always know what's happening without reading status text.
 - **Speak instead of typing**, using Chrome's on-device speech recognition when it's available.
-- **Scan, Record and Follow.** Take a photo with the camera, turn a voice note or meeting into notes and action items, or share your screen so ROOK can guide you step by step.
+- **Scan and Record.** Take a photo with the camera, or turn a voice note or meeting into notes and action items.
 - **Projects.** Notes (goals, tone, prices) that ROOK reads with every question in that project; kept on the device and cleaned by the shield.
 - **Research reports** with section tabs, tables, numbered sources, and a summary card and follow-up questions written by Gemini Nano on the device.
 - **Result cards.** Research results emerge as cards beside the report, each joined to its section by a line.
