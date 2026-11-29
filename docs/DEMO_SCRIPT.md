@@ -66,10 +66,11 @@ instead of copying something I don't."
 ## 6. Research with result cards (2:05 to 2:30)
 
 DO: bring ROOK back (click the bird). Click the globe, paste:
-"Compare the best ways for a small shop in Nigeria to accept card and transfer payments: POS terminals, payment links and
-USSD. Show fees, setup time and payout speed in a table, list the key findings, and recommend next steps."
+"Research the best ways for a small shop in Nigeria to accept card and transfer payments. Write it as a report with
+these sections: Overview, Key findings, Comparison (a table of POS, payment links and USSD with fees, setup time and payout
+speed), and Recommendations."
 
-SAY: "Research goes to the cloud with Google Search. The answer becomes a report, and result cards appear beside it:
+SAY: "Research goes to the cloud with Google Search. The answer becomes a report with tabs for each section, and result cards appear beside it:
 findings, the data, next steps. The summary is written by Gemini Nano on my device."
 
 ## 7. Offline, and close (2:30 to 2:50)
